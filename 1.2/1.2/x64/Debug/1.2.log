@@ -1,0 +1,13 @@
+﻿main.obj : error LNK2005: "public: __cdecl Counter::Counter(void)" (??0Counter@@QEAA@XZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: void __cdecl Counter::Display(void)const " (?Display@Counter@@QEBAXXZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: void __cdecl Counter::Increment(void)" (?Increment@Counter@@QEAAXXZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: void __cdecl Counter::Init(int,int,int)" (?Init@Counter@@QEAAXHHH@Z) already defined in Counter.obj
+main.obj : error LNK2005: "public: void __cdecl Counter::Read(void)" (?Read@Counter@@QEAAXXZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: int __cdecl Counter::getCurrent(void)const " (?getCurrent@Counter@@QEBAHXZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: int __cdecl Counter::getMax(void)const " (?getMax@Counter@@QEBAHXZ) already defined in Counter.obj
+main.obj : error LNK2005: "public: int __cdecl Counter::getMin(void)const " (?getMin@Counter@@QEBAHXZ) already defined in Counter.obj
+main.obj : error LNK2005: "class Counter __cdecl makeCounter(int,int,int)" (?makeCounter@@YA?AVCounter@@HHH@Z) already defined in Counter.obj
+main.obj : error LNK2005: "public: bool __cdecl Counter::setCurrent(int)" (?setCurrent@Counter@@QEAA_NH@Z) already defined in Counter.obj
+main.obj : error LNK2005: "public: bool __cdecl Counter::setMax(int)" (?setMax@Counter@@QEAA_NH@Z) already defined in Counter.obj
+main.obj : error LNK2005: "public: bool __cdecl Counter::setMin(int)" (?setMin@Counter@@QEAA_NH@Z) already defined in Counter.obj
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 1\1.2\1.2\x64\Debug\1.2.exe : fatal error LNK1169: one or more multiply defined symbols found

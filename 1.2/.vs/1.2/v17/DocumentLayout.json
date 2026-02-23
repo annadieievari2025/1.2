@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|solutionrelative:Counter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{534BEA81-5002-4B23-B91B-2C625B868FB7}|1.2.vcxproj|solutionrelative:Counter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E492DD5-134C-9483-A1EE-C9DABA804943}|..\\UnitTest1\\UnitTest1.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-23T13:22:41.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-17T19:08:59.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Counter.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.cpp",
+              "RelativeDocumentMoniker": "Counter.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.cpp",
+              "RelativeToolTip": "Counter.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-23T13:45:58.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Counter.h",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.h",
+              "RelativeDocumentMoniker": "Counter.h",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041E\u041E\u041F\\\u0422\u0435\u043C\u0430 1\\1.2\\1.2\\Counter.h",
+              "RelativeToolTip": "Counter.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T19:08:12.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
